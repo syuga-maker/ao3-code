@@ -1,0 +1,116 @@
+
+.email-container {
+  max-width: 36em;
+  margin: 1.5em auto;
+  background-color: #ffffff;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.email-header {
+  padding: 0.8em 1.2em;
+  background-color: #f6f8fa;
+  border-bottom: 1px solid #e1e4e8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.email-subject {
+  font-size: 1.15em;
+  font-weight: bold;
+  color: #24292e;
+  margin-top: 0;
+  margin-bottom: 0.6em;
+  line-height: 1.3;
+}
+
+
+.email-row {
+  display: flex;
+  align-items: baseline;
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+}
+
+
+.email-header p,
+.email-row p {
+  margin: 0;
+  padding: 0;
+}
+
+.email-label {
+  font-weight: bold;
+  color: #444d56;
+  flex-shrink: 0;
+  width: 4.5em;
+}
+
+.email-value {
+  color: #24292e;
+  word-break: break-all;
+}
+
+.email-body {
+  padding: 1.2em;
+  font-size: 0.95em;
+  line-height: 1.5;
+  color: #24292e;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+.email-body p {
+  margin-top: 0;
+  margin-bottom: 0.8em;
+}
+
+.email-signature {
+  margin-top: 1.2em;
+  padding-top: 0.6em;
+  border-top: 1px dashed #d1d5da;
+  font-size: 0.85em;
+  color: #586069;
+  line-height: 1.4;
+}
+
+.email-attachment-box {
+  margin-top: 1.2em;
+  padding-top: 0.8em;
+  border-top: 1px solid #e1e4e8;
+}
+
+.email-attachment-title {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #586069;
+  margin-bottom: 0.5em;
+}
+
+.email-attachment-item {
+  display: inline-block;
+  background-color: #f6f8fa;
+  border: 1px solid #d1d5da;
+  border-radius: 4px;
+  padding: 0.4em 0.8em;
+  margin-right: 0.5em;
+  margin-bottom: 0.5em;
+  font-size: 0.85em;
+  line-height: 1.4;
+  vertical-align: top;
+}
+
+.email-attachment-name {
+  font-weight: bold;
+  color: #0366d6;
+}
+
+.email-attachment-size {
+  color: #586069;
+  font-size: 0.9em;
+  margin-left: 0.3em;
+}
+
