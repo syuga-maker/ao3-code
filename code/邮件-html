@@ -1,0 +1,28 @@
+<div class="email-container">
+  <!-- 头部信息 -->
+  <div class="email-header">
+    <div class="email-subject">主题：1月工作计划安排</div>
+    <div class="email-row"><span class="email-label">发件人：</span><span class="email-value">AAAA &lt;xxxx@gmail.com&gt;</span></div>
+    <div class="email-row"><span class="email-label">收件人：</span><span class="email-value">BBBB &lt;xxxx@gmail.com&gt;</span></div>
+    <div class="email-row"><span class="email-label">时间：</span><span class="email-value">2026年12月30日 14:32</span></div>
+  </div>
+
+  <!-- 正文部分 -->
+  <div class="email-body">
+    <p>Dear All,</p>
+    <p>1月工作计划安排已出，详情请看附件。请各部门负责人仔细查阅，积极配合工作。</p>
+    <p>收到后请回复。</p>
+
+    <!-- 签名栏 -->
+    <div class="email-signature">
+      总经办<br>Alex
+    </div>
+
+    <!-- 附件部分 -->
+    <div class="email-attachment-box">
+      <div class="email-attachment-title">₪ 附件 (2 个文件)</div>
+      <div class="email-attachment-item"><span>ↆ</span> <span class="email-attachment-name">1月工作计划安排_最终版.pdf</span> <span class="email-attachment-size">(3.4 MB)</span></div>
+      <div class="email-attachment-item"><span>ↆ</span> <span class="email-attachment-name">1月工作时间表.png</span> <span class="email-attachment-size">(820 KB)</span></div>
+    </div>
+  </div>
+</div>
